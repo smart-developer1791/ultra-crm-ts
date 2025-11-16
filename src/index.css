@@ -1,0 +1,24 @@
+/* src/index.css */
+
+/**
+ * Global styles for Tailwind CSS v4
+ *
+ * Tailwind v4 uses a single @import for zero-config setup.
+ * This file is imported in main.tsx and applies globally.
+ *
+ * - @import "tailwindcss" loads base, components, and utilities automatically.
+ * - No PostCSS config or tailwind.config.js needed for basic projects.
+ * - Customize theme in CSS with @layer or @theme directives if needed.
+ *
+ * @see https://tailwindcss.com/docs/guides/vite
+ * @see https://tailwindcss.com/blog/tailwindcss-v4
+ */
+@import "tailwindcss";
+
+/* Optional: Custom global styles */
+/* Add your custom CSS here if needed */
+/* Example: */
+/* body { */
+/*   margin: 0; */
+/*   font-family: system-ui, -apple-system, sans-serif; */
+/* } */
